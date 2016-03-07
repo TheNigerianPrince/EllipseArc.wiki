@@ -182,7 +182,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file50.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_50_modifier_samples.png" target="_blank"><img src="./samples/megatest/images/megatest_50_modifier_samples.png" height="100"></a>
+		<a href="./samples/megatest/images/megatest_50_modifier_samples.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577588/34b743a4-e4e7-11e5-8f56-f6b156b69e50.png" height="100"></a>
 		<br>
 		<br>
 	</li>
@@ -198,7 +198,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file42.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_42_grid_tests.png" target="_blank"><img src="./samples/megatest/images/megatest_42_grid_tests.png" height="100"></a>
+		<a href="./samples/megatest/images/megatest_42_grid_tests.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577555/143b591c-e4e7-11e5-9ab1-373f405fbdee.png" height="100"></a>
 		<br>
 		<br>
 	</li>
@@ -214,7 +214,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file43b.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_43b_grid_tests.png" target="_blank"><img src="./samples/megatest/images/megatest_43b_grid_tests.png" height="100"></a>
+		<a href="./samples/megatest/images/megatest_43b_grid_tests.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577572/2494bd30-e4e7-11e5-9dca-8152e2ac3066.png" height="100"></a>
 		<br>
 		<br>
 	</li>
@@ -230,7 +230,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file40.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_40_weird_tchord_tests.png" target="_blank"><img src="./samples/megatest/images/megatest_40_weird_tchord_tests.png" height="100"></a>
+		<a href="./samples/megatest/images/megatest_40_weird_tchord_tests.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577537/02b3f776-e4e7-11e5-8054-3ab9a10ba779.png" height="100"></a>
 		<br>
 		<br>
 	</li>
@@ -246,7 +246,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file38c.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_38c_general_shapes.png" target="_blank"><img src="./samples/megatest/images/megatest_38c_general_shapes.png" height="200"></a>
+		<a href="./samples/megatest/images/megatest_38c_general_shapes.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577517/eec9f7ce-e4e6-11e5-92e7-c6cc9f310bf5.png" height="200"></a>
 		<br>
 		<br>
 	</li>
@@ -262,7 +262,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file27b.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_27_testing_different_arc_shapes_300x250_thick10__70.png" target="_blank"><img src="./samples/megatest/images/megatest_27_testing_different_arc_shapes_300x250_thick10__70.png" height="100"></a>
+		<a href="https://cloud.githubusercontent.com/assets/16231893/13577478/bf668786-e4e6-11e5-856e-33cbb3798cbd.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577478/bf668786-e4e6-11e5-856e-33cbb3798cbd.png" height="100"></a>
 		<br>
 		<br>
 	</li>
@@ -278,7 +278,7 @@ boundary between entries
 		<br>
 		<a href="./samples/megatest/code/megatest_input_file29.txt" target="_blank">View the code</a>
 		<br>
-		<a href="./samples/megatest/images/megatest_29_tchords_40x40_thick10.png" target="_blank"><img src="./samples/megatest/images/megatest_29_tchords_40x40_thick10.png" height="100"></a>
+		<a href="./samples/megatest/images/megatest_29_tchords_40x40_thick10.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/16231893/13577494/dd2ce486-e4e6-11e5-8c59-ab55a135d329.png" height="100"></a>
 		<br>
 		<br>
 	</li>

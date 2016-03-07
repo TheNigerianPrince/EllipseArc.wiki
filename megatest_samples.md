@@ -55,109 +55,109 @@ If executed without any arguments, it scans the current directory for any text f
 	<a href="#megatest_arguments" class="section_anchor"></a>
 </h1>
 
-	<div id="usage" class="prettyprint">
-&lt;shape_id1&gt;=&lt;colour1&gt;=&lt;pct_transparency1&gt;=&lt;thickness&gt;,x1,y1,x2,y2,x3,y3|&lt;shape_id2&gt;...
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARC[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCCHORD[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCTRUECHORD[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCSEGMENT[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=CIRCLE[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ELLIPSE[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINE,&lt;start_x&gt;,&lt;start_y&gt;,&lt;end_x&gt;,&lt;end_y&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINEANGLE,&lt;start_x&gt;,&lt;start_y&gt;,&lt;line_angle&gt;,&lt;line_length&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINEGRAD,&lt;start_x&gt;,&lt;start_y&gt;,&lt;x_increment&gt;,&lt;y_increment&gt;,&lt;line_length&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=POINT,&lt;start_x&gt;,&lt;start_y&gt;,[&lt;fill_to_border_color&gt;]
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=POLYGON,&lt;x1&gt;,&lt;y1&gt;,&lt;x2&gt;,&lt;y2&gt;,&lt;x3&gt;,&lt;y3&gt...;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=RECTANGLE,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=SQUARE,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;;
-		<br>
-		<br>
-&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=TEXT,&lt;font&gt;,&lt;font_size&gt;&lt;startpoint_x&gt;,&lt;startpoint_y&gt;,&lt;text_angle&gt;,&lt;text&gt;;
-		<br>
-		<br>
-[BGIMGDIMS|CANVAS]=&lt;img_type&gt;=&lt;img_width&gt;=&lt;img_height&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;rotation_degrees&gt;=&lt;shrink_width&gt;=&lt;shrink_height&gt;	// For the background image
-		<br>
-		<br>
-IMAGEBORDER=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;;
-		<br>
-		<br>
-MOVE=&lt;shape_id&gt;,&lt;delta_x&gt;,&lt;delta_y&gt;
-		<br>
-		<br>
-MOVEGROUP=&lt;group_id_prefix&gt;,&lt;delta_x&gt;,&lt;delta_y&gt;
-		<br>
-		<br>
-MOVEALL=&lt;delta_x&gt;,&lt;delta_y&gt;
-		<br>
-		<br>
-IMAGEFILE=&lt;output_image_file_name&gt;
-		<br>
-		<br>
-		<ul>
-			<li>The "<strong>|</strong>" character marks the end of a line entry</li>
-			<li>Use "<strong>//</strong>" to comment out a single line entry</li>
-			<li>Use the "<strong>|/*</strong>" and "<strong>*/|</strong>" pair to comment out a block of entries.</li>
-			<li>The "<strong>img_type</strong>" can be set to <strong>gif</strong>, <strong>jpg</strong>, <strong>png</strong></li>
-			<li>The "<strong>shape_id</strong>" label does not have to be unique: each line entry is processed independently of the others so the
-				exact same label can be used on different shapes.  However using unique labels makes it easier for you (the human... or alien)
-				to track what your shapes are doing.  It is also useful if you want to move a shape or group of shapes.</li>
-			<li>A positive "<strong>thickness</strong>" will thicken the lines of the object where relevant</li>
-			<li>A zero "<strong>thickness</strong>" will result in a solidly filled object where relevant</li>
-			<li>A negative "<strong>thickness</strong>" will result in a hollow object where relevant</li>
-			<li>"<strong>BGIMGDIMS</strong>" defines the background image dimensions ie the canvas</li>
-			<li>"<strong>CANVAS</strong>" is an alias for BGIMGDIMS</li>
-			<li>"<strong>IMAGEBORDER</strong>" will draw a border of the specified colour around the image.  It is the last thing drawn, so it will be on top of anything else that passes the border of the image.</li>
-			<li>"<strong>IMAGEFILE</strong>" saves the image to an output file with the name provided to this line.</li>
-			<li>"<strong>TRIM</strong>" causes the arc, circle or ellipse to remove the top and bottom tips which appear as pixels.  The resulting shape looks smoother, however it may also make the final shape look blocky</li>
-			<li>"<strong>SMOOTH</strong>" targets only pixels that stick out.  It is a softer option than TRIM.  Try SMOOTH before going for TRIM.</li>
-			<li>"<strong>MOVE</strong>" will move the shapes whose names exactly match &lt;shape_id&gt;</li>
-			<li>"<strong>MOVEGROUP</strong>" will move any shapes whose names contain the &lt;group_id_prefix&gt; string</li>
-			<li>"<strong>MOVEALL</strong>" will move all shapes in the canvas</li>
-			<li>"<strong>LINEA</strong>" is an alias for "<strong>LINEANGLE</strong>"</li>
-			<li>"<strong>LINEG</strong>" is an alias for "<strong>LINEGRAD</strong>"</li>
-			<li>"<strong>LINEGRADIENT</strong>" is an alias for "<strong>LINEGRAD</strong>" (rather long, innit?)</li>
-			<li>"<strong>ARCC</strong>" is an alias for "<strong>ARCCHORD</strong>"</li>
-			<li>"<strong>CHORD</strong>" is an alias for "<strong>ARCCHORD</strong>"</li>
-			<li>"<strong>PIE</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>
-			<li>"<strong>ARCS</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>
-			<li>"<strong>SEGMENT</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>
-			<li>"<strong>ARCT</strong>" is an alias for "<strong>ARCTRUECHORD</strong>"</li>
-			<li>"<strong>TCHORD</strong>" is an alias for "<strong>ARCTRUECHORD</strong>"</li>
-			<li>"<strong>RECT</strong>" is an alias for "<strong>RECTANGLE</strong>"</li>
-			<li>"<strong>TEXT</strong>" entries permit you to use the newline character <strong>\n</strong> or you can press the <strong>ENTER</strong> key directly</li>
-			<li>"<strong>width_thickness/height_thickness</strong>" specify the internal thickness of the width and height</li>
-			<li>"If the internal thickness of an arc exceeds the width or height, the thickness defaults to zero - so the shape will be solidly filled.</li>
-			<li>"<strong>FLIPV</strong>" will flip the shape vertically.  An even number of FLIPV entries on the same shape will cancel out.</li>
-			<li>"<strong>FLIPH</strong>" will flip the shape horizontally.  An even number of FLIPH entries on the same shape will cancel out.</li>
-			<li>"<strong>COMP</strong>" will draw the complement (ie opposite side) of the shape.  An even number of COMP entries on the same shape will cancel out.</li>
-		</ul>
-	</div>
+`	<div id="usage" class="prettyprint">`
+`&lt;shape_id1&gt;=&lt;colour1&gt;=&lt;pct_transparency1&gt;=&lt;thickness&gt;,x1,y1,x2,y2,x3,y3|&lt;shape_id2&gt;...`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARC[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCCHORD[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCTRUECHORD[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ARCSEGMENT[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;,&lt;start_angle&gt;,&lt;end_angle&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=CIRCLE[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness[/height_thickness]&gt;=ELLIPSE[TRIM][SMOOTH][FLIPV][FLIPH][COMP],&lt;rotation_angle&gt;,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINE,&lt;start_x&gt;,&lt;start_y&gt;,&lt;end_x&gt;,&lt;end_y&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINEANGLE,&lt;start_x&gt;,&lt;start_y&gt;,&lt;line_angle&gt;,&lt;line_length&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=LINEGRAD,&lt;start_x&gt;,&lt;start_y&gt;,&lt;x_increment&gt;,&lt;y_increment&gt;,&lt;line_length&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=POINT,&lt;start_x&gt;,&lt;start_y&gt;,[&lt;fill_to_border_color&gt;]`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=POLYGON,&lt;x1&gt;,&lt;y1&gt;,&lt;x2&gt;,&lt;y2&gt;,&lt;x3&gt;,&lt;y3&gt...;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=RECTANGLE,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;,&lt;full_height&gt;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=SQUARE,&lt;centre_x&gt;,&lt;centre_y&gt;,&lt;full_width&gt;;`
+		`<br>`
+		`<br>`
+`&lt;shape_id&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;=TEXT,&lt;font&gt;,&lt;font_size&gt;&lt;startpoint_x&gt;,&lt;startpoint_y&gt;,&lt;text_angle&gt;,&lt;text&gt;;`
+		`<br>`
+		`<br>`
+`[BGIMGDIMS|CANVAS]=&lt;img_type&gt;=&lt;img_width&gt;=&lt;img_height&gt;=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;rotation_degrees&gt;=&lt;shrink_width&gt;=&lt;shrink_height&gt;	// For the background image`
+		`<br>`
+		`<br>`
+`IMAGEBORDER=&lt;colour&gt;=&lt;pct_transparency&gt;=&lt;thickness&gt;;`
+		`<br>`
+		`<br>`
+`MOVE=&lt;shape_id&gt;,&lt;delta_x&gt;,&lt;delta_y&gt;`
+		`<br>`
+		`<br>`
+`MOVEGROUP=&lt;group_id_prefix&gt;,&lt;delta_x&gt;,&lt;delta_y&gt;`
+		`<br>`
+		`<br>`
+`MOVEALL=&lt;delta_x&gt;,&lt;delta_y&gt;`
+		`<br>`
+		`<br>`
+`IMAGEFILE=&lt;output_image_file_name&gt;`
+		`<br>`
+		`<br>`
+		`<ul>`
+			`<li>The "<strong>|</strong>" character marks the end of a line entry</li>`
+			`<li>Use "<strong>//</strong>" to comment out a single line entry</li>`
+			`<li>Use the "<strong>|/*</strong>" and "<strong>*/|</strong>" pair to comment out a block of entries.</li>`
+			`<li>The "<strong>img_type</strong>" can be set to <strong>gif</strong>, <strong>jpg</strong>, <strong>png</strong></li>`
+			`<li>The "<strong>shape_id</strong>" label does not have to be unique: each line entry is processed independently of the others so the`
+				`exact same label can be used on different shapes.  However using unique labels makes it easier for you (the human... or alien)`
+				`to track what your shapes are doing.  It is also useful if you want to move a shape or group of shapes.</li>`
+			`<li>A positive "<strong>thickness</strong>" will thicken the lines of the object where relevant</li>`
+			`<li>A zero "<strong>thickness</strong>" will result in a solidly filled object where relevant</li>`
+			`<li>A negative "<strong>thickness</strong>" will result in a hollow object where relevant</li>`
+			`<li>"<strong>BGIMGDIMS</strong>" defines the background image dimensions ie the canvas</li>`
+			`<li>"<strong>CANVAS</strong>" is an alias for BGIMGDIMS</li>`
+			`<li>"<strong>IMAGEBORDER</strong>" will draw a border of the specified colour around the image.  It is the last thing drawn, so it will be on top of anything else that passes the border of the image.</li>`
+			`<li>"<strong>IMAGEFILE</strong>" saves the image to an output file with the name provided to this line.</li>`
+			`<li>"<strong>TRIM</strong>" causes the arc, circle or ellipse to remove the top and bottom tips which appear as pixels.  The resulting shape looks smoother, however it may also make the final shape look blocky</li>`
+			`<li>"<strong>SMOOTH</strong>" targets only pixels that stick out.  It is a softer option than TRIM.  Try SMOOTH before going for TRIM.</li>`
+			`<li>"<strong>MOVE</strong>" will move the shapes whose names exactly match &lt;shape_id&gt;</li>`
+			`<li>"<strong>MOVEGROUP</strong>" will move any shapes whose names contain the &lt;group_id_prefix&gt; string</li>`
+			`<li>"<strong>MOVEALL</strong>" will move all shapes in the canvas</li>`
+			`<li>"<strong>LINEA</strong>" is an alias for "<strong>LINEANGLE</strong>"</li>`
+			`<li>"<strong>LINEG</strong>" is an alias for "<strong>LINEGRAD</strong>"</li>`
+			`<li>"<strong>LINEGRADIENT</strong>" is an alias for "<strong>LINEGRAD</strong>" (rather long, innit?)</li>`
+			`<li>"<strong>ARCC</strong>" is an alias for "<strong>ARCCHORD</strong>"</li>`
+			`<li>"<strong>CHORD</strong>" is an alias for "<strong>ARCCHORD</strong>"</li>`
+			`<li>"<strong>PIE</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>`
+			`<li>"<strong>ARCS</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>`
+			`<li>"<strong>SEGMENT</strong>" is an alias for "<strong>ARCSEGMENT</strong>"</li>`
+			`<li>"<strong>ARCT</strong>" is an alias for "<strong>ARCTRUECHORD</strong>"</li>`
+			`<li>"<strong>TCHORD</strong>" is an alias for "<strong>ARCTRUECHORD</strong>"</li>`
+			`<li>"<strong>RECT</strong>" is an alias for "<strong>RECTANGLE</strong>"</li>`
+			`<li>"<strong>TEXT</strong>" entries permit you to use the newline character <strong>\n</strong> or you can press the <strong>ENTER</strong> key directly</li>`
+			`<li>"<strong>width_thickness/height_thickness</strong>" specify the internal thickness of the width and height</li>`
+			`<li>"If the internal thickness of an arc exceeds the width or height, the thickness defaults to zero - so the shape will be solidly filled.</li>`
+			`<li>"<strong>FLIPV</strong>" will flip the shape vertically.  An even number of FLIPV entries on the same shape will cancel out.</li>`
+			`<li>"<strong>FLIPH</strong>" will flip the shape horizontally.  An even number of FLIPH entries on the same shape will cancel out.</li>`
+			`<li>"<strong>COMP</strong>" will draw the complement (ie opposite side) of the shape.  An even number of COMP entries on the same shape will cancel out.</li>`
+		`</ul>`
+	`</div>`
 
 
 
